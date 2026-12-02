@@ -1,0 +1,7 @@
+executing Testcase id -->TC_001
+#6960eac0c941646b7a8b3e68 is the item Number
+$11500 is the cost of the product
+order id - | 6b07fe83f1e24e33a3cb295f | 
+Order ID: 6b07fe83f1e24e33a3cb295f
+Actual Order ID is6b07fe83f1e24e33a3cb295f
+6b07fe83f1e24e33a3cb295f----

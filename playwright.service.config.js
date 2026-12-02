@@ -1,0 +1,27 @@
+
+const { defineConfig } = require('@playwright/test');
+
+const {
+    createAzurePlaywrightConfig,
+    ServiceOS
+} = require('@azure/playwright');
+
+const { DefaultAzureCredential } = require('@azure/identity');
+
+const config = require('./playwright.config');
+
+module.exports = defineConfig(
+    config,
+    createAzurePlaywrightConfig(config, {
+        exposeNetwork: '<loopback>',
+        connectTimeout: 180000,
+        os: ServiceOS.LINUX,
+        credential: new DefaultAzureCredential(),
+    }),
+    {
+        reporter: [
+            ['html', { open: 'never' }],
+            ['@azure/playwright/reporter'],
+        ],
+    }
+);
