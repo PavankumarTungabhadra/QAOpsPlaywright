@@ -8,12 +8,7 @@ class GetTestData {
 
         const workbook = new ExcelJS.Workbook();
 
-        const filePath = path.join(
-            __dirname,
-            '..',
-            'TestData',
-            'InputSheet.xlsx'
-        );
+        const filePath = path.join(__dirname,'..','TestData', 'InputSheet.xlsx');
 
         await workbook.xlsx.readFile(filePath);
 
