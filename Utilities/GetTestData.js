@@ -1,5 +1,6 @@
 
 const ExcelJS = require('exceljs');
+const path = require('path');
 
 class GetTestData {
 
@@ -7,9 +8,20 @@ class GetTestData {
 
         const workbook = new ExcelJS.Workbook();
 
-        await workbook.xlsx.readFile( "C:/PlayWrightAutomation/TestData/InputSheet.xlsx" );
+        const filePath = path.join(
+            __dirname,
+            '..',
+            'TestData',
+            'InputSheet.xlsx'
+        );
 
-        const workSheet = workbook.getWorksheet("inputData");
+        await workbook.xlsx.readFile(filePath);
+
+        const workSheet = workbook.getWorksheet('inputData');
+
+        if (!workSheet) {
+            throw new Error("Worksheet 'inputData' not found");
+        }
 
         const headerRow = workSheet.getRow(1);
 
@@ -20,13 +32,14 @@ class GetTestData {
         // Identify the primary column
         headerRow.eachCell((cell, columnNumber) => {
 
-            if (cell.value === "TestCaseNumber") {
+            if (String(cell.value).trim() === 'TestCaseNumber') {
                 primaryCellIndex = columnNumber;
             }
+
         });
 
         if (!primaryCellIndex) {
-            throw new Error("TestCaseNumber column not found");
+            throw new Error('TestCaseNumber column not found');
         }
 
         // Find matching test case
@@ -34,15 +47,21 @@ class GetTestData {
 
             const row = workSheet.getRow(rowNumber);
 
-            if (row.getCell(primaryCellIndex).value === testID) {
+            const excelTestID = String(
+                row.getCell(primaryCellIndex).value ?? ''
+            ).trim();
+
+            if (excelTestID === String(testID).trim()) {
 
                 headerRow.eachCell((cell, columnNumber) => {
 
                     const columnName = cell.value;
 
                     if (columnName) {
-                        testData[columnName] =
+
+                        testData[String(columnName).trim()] =
                             row.getCell(columnNumber).value;
+
                     }
 
                 });
