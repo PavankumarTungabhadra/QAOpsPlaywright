@@ -8,7 +8,7 @@ class MyCartPage {
         this.testDataContext= testDataContext;
         this.testData=testData;
         this.cartSection = this.page.locator(".cartSection").first();
-        this.productName = this.page.locator(".cartSection h3");
+        this.productName = this.page.locator(".cartSection h3").first();
         this.productCost = this.page.locator("[class='prodTotal cartSection']").first().locator("p");
         this.subTotal = this.page.locator("[class='totalRow'] span").nth(1);
         this.totalCost = this.page.locator("[class='totalRow'] span").nth(4);
