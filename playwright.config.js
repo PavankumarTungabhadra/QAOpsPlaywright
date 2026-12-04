@@ -18,7 +18,8 @@ const config=({
     actionTimeout: 10 * 1000,
     navigationTimeout: 30 * 1000,
   browserName:'firefox',
-  headless: false,
+   // Local: Headed | GitHub Actions: Headless
+    headless: !!process.env.CI,
   screensho:'on',
   trace:'retain-on-failure',
   viewreport:null,
