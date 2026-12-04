@@ -4,6 +4,7 @@ class MyCartPage {
 
     constructor(page,testDataContext,testData) {
        /** @type {import('@playwright/test').Page} */
+       //comments
         this.page = page;
         this.testDataContext= testDataContext;
         this.testData=testData;
