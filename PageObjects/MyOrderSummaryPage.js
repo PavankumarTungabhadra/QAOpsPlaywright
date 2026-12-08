@@ -2,6 +2,7 @@
 const{ReusableMethods}= require('./ReusableMethods');
 class MyOrderSummaryPage
 {
+    // Author : Pavankumar T
     constructor(page,testDataContext,testData) {
        /** @type {import('@playwright/test').Page} */
         this.page = page;
@@ -16,6 +17,7 @@ class MyOrderSummaryPage
         
     }
 
+    // Author : Pavankumar T
     async verifyOrderInOrdersTable()
     {
         await this.reusableMethods.navigateToOrdersScreen();
