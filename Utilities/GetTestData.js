@@ -12,6 +12,7 @@ class GetTestData {
 
         await workbook.xlsx.readFile(filePath);
 
+        // Get the worksheet named 'inputData'
         const workSheet = workbook.getWorksheet('inputData');
 
         if (!workSheet) {
