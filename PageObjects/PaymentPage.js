@@ -2,6 +2,7 @@ const { expect } = require('@playwright/test');
 const { ReusableMethods } = require('./ReusableMethods');
 const {GetTestData}= require('../Utilities/GetTestData');
 class PaymentPage {
+    // Author : Pavankumar T
     constructor(page,testDataContext,testData) {
        /** @type {import('@playwright/test').Page} */
         this.page = page;
@@ -23,6 +24,7 @@ class PaymentPage {
 
     }
 
+    // Author : Pavankumar T
     async fillPaymentDetails() {
 
         await this.paymentPageWaitFor.waitFor();

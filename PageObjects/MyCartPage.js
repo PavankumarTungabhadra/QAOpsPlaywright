@@ -2,6 +2,7 @@ const { expect } = require('@playwright/test');
 const { ReusableMethods } = require('./ReusableMethods');
 class MyCartPage {
 
+    // Author : Pavankumar T
     constructor(page,testDataContext,testData) {
        /** @type {import('@playwright/test').Page} */
        //comments
@@ -25,6 +26,7 @@ class MyCartPage {
 
 
 
+    // Author : Pavankumar T
     async validateOrderDetailsAndCheckout() {
         let itemNumber;
         let productCost;

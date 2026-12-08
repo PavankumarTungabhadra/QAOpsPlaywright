@@ -10,6 +10,7 @@ const {OrderSummaryPage}= require('./OrderSummaryPage');
 
 class PageObjectManager
 {
+    // Author : Pavankumar T
     constructor(page, testDataContext,testData)
     {
 
@@ -19,33 +20,40 @@ class PageObjectManager
         this.testData=testData;
     }
 
+    // Author : Pavankumar T
      getLoginInstance()
     {
       return this.loginPage??=new LoginPage(this.page, this.testDataContext,this.testData);
     }
+    // Author : Pavankumar T
     getMyOrdersInstance()
     {
         return this.myOrders??=new MyOrdersPage(this.page, this.testDataContext,this.testData);
 
     }
+    // Author : Pavankumar T
     getClientDashBoardInstance()
     {
         return this.clientDashBoardPage??= new ClientDashBoardPage(this.page, this.testDataContext,this.testData);
     }
 
+    // Author : Pavankumar T
     getMyOrderSummaryInstance()
     {
         return this.myOrderSummaryPage??= new MyOrderSummaryPage(this.page, this.testDataContext,this.testData);
     }
+    // Author : Pavankumar T
      getPaymentInstance()
     {
         return this.paymentPage??=new PaymentPage(this.page, this.testDataContext,this.testData);
     }
 
+    // Author : Pavankumar T
     getOrderSummaryInstance()
     {
         return this.orderSummaryPage??= new OrderSummaryPage(this.page, this.testDataContext,this.testData);
     }
+    // Author : Pavankumar T
     getMyCartInstance()
     {
         return this.myCartPage??= new MyCartPage(this.page, this.testDataContext,this.testData);

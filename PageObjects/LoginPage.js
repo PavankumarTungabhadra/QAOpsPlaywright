@@ -1,6 +1,7 @@
 const{ReusableMethods}= require('./ReusableMethods');
 class LoginPage {
 
+    // Author : Pavankumar T
     constructor(page,testDataContext,testData) {
        /** @type {import('@playwright/test').Page} */
         this.page = page;
@@ -12,10 +13,12 @@ class LoginPage {
     }
 
 
+    // Author : Pavankumar T
     async launchUrl() {
         await this.page.goto("https://rahulshettyacademy.com/client/#/auth/login");
     }
 
+    // Author : Pavankumar T
     async loginToClieantApplication() {
         await this.launchUrl();
        await this.userName.fill(this.testData.userName);
