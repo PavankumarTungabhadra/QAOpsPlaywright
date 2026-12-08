@@ -10,7 +10,7 @@
     "safariTestConfig": "npx playwright test tests/PlaceOrderUsingPOM.spec.js --config playwright.config1.js --project=safari",
     "chromeTestConfig": "npx playwright test tests/PlaceOrderUsingPOM.spec.js --config playwright.config1.js --project=chrome",
     "CucumberRegression": "cucumber-js features/Ecommerce.feature --tags @regression --format html:Regression-Run.html",
-    "AzurRun":"npx playwright test --config=playwright.service.config.js --workers=4"
+    "AzurRun": "npx playwright test --config=playwright.service.config.js --workers=4"
   },
   "keywords": [],
   "author": "",
@@ -19,6 +19,7 @@
   "devDependencies": {
     "@azure/identity": "^4.14.1",
     "@azure/playwright": "^1.1.6",
+    "@playwright/mcp": "^0.0.86",
     "@playwright/test": "^1.64.1",
     "@types/node": "^26.6.6",
     "allure-playwright": "^3.15.0",
