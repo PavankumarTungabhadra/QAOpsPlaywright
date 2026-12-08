@@ -7,7 +7,7 @@
 				"@playwright/mcp@latest"
 			],
 			"env": {
-				"PLAYWRIGHT_MCP_GRANT_PERMISSIONS": "geolocation,notifications,clipboard-read,clipboard-write,camera,microphone,midi,midi-sysex,background-sync,payment-handler,sensors,push,idle-detection,storage-access,top-level-storage-access,display-capture,video-capture,fullscreen,downloads,local-fonts,nfc,periodic-background-sync"
+				"PLAYWRIGHT_MCP_GRANT_PERMISSIONS": "geolocation,notifications,clipboard-read,clipboard-write,camera,microphone,midi,midi-sysex,background-sync,payment-handler,storage-access,local-fonts"
 			}
 		}
 	}
