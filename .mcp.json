@@ -6,6 +6,9 @@
 			"args": [
 				"@playwright/mcp@latest"
 			],
+			"env": {
+				"PLAYWRIGHT_MCP_GRANT_PERMISSIONS": "geolocation,notifications,clipboard-read,clipboard-write,camera,microphone,midi,midi-sysex,background-sync,payment-handler,storage-access,local-fonts"
+			},
 			"tools": [
 				"*"
 			]
