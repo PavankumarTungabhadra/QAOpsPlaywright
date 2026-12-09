@@ -1,0 +1,55 @@
+- generic [ref=e433]:
+  - banner [ref=e434]:
+    - generic [ref=e435]:
+      - generic [ref=e436]: GREENKART
+      - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e438] [cursor=pointer]:
+        - /url: https://rahulshettyacademy.com/hyd-qa-summit
+  - generic [ref=e443]:
+    - generic [ref=e444]:
+      - generic [ref=e445]:
+        - generic [ref=e446]:
+          - generic [ref=e447]: "Page size:"
+          - combobox "Page size:" [ref=e448]:
+            - option "5"
+            - option "10" [selected]
+            - option "20"
+        - generic [ref=e449]:
+          - generic [ref=e450]: "Search:"
+          - searchbox "Search:" [active] [ref=e451]: Tomato
+      - list "Pagination" [ref=e453]:
+        - listitem:
+          - button "First" [disabled]
+        - listitem:
+          - button "Previous" [disabled]
+        - listitem [ref=e454]:
+          - button "1 (current)" [ref=e455] [cursor=pointer]:
+            - text: "1"
+            - generic [ref=e456]: (current)
+        - listitem:
+          - button "Next" [disabled]
+        - listitem:
+          - button "Last" [disabled]
+    - table [ref=e467]:
+      - alert [ref=e468]: "Sorted by name: descending order"
+      - rowgroup [ref=e469]:
+        - row [ref=e470]:
+          - 'columnheader "Veg/fruit name: activate to sort column ascending" [ref=e471] [cursor=pointer]': Veg/fruit name
+          - 'columnheader "Price: activate to sort column ascending" [ref=e473] [cursor=pointer]': Price
+          - 'columnheader "Discount price: activate to sort column ascending" [ref=e474] [cursor=pointer]': Discount price
+      - rowgroup [ref=e475]:
+        - row [ref=e480]:
+          - cell "Tomato" [ref=e481]
+          - cell "37" [ref=e482]
+          - cell "26" [ref=e483]
+  - generic [ref=e496]:
+    - generic [ref=e497]: Delivery Date
+    - generic [ref=e499]:
+      - generic [ref=e500]:
+        - spinbutton "--" [ref=e501]: "12"
+        - generic [ref=e502]: /
+        - generic [ref=e503]: "0"
+        - spinbutton "--" [ref=e504]: "9"
+        - generic [ref=e505]: /
+        - spinbutton "----" [ref=e506]: "2026"
+      - button [ref=e507] [cursor=pointer]
+      - button [ref=e511] [cursor=pointer]

@@ -5,6 +5,7 @@ const{PaymentPage}= require('./PaymentPage');
 const{MyCartPage}= require('./MyCartPage');
 const{MyOrdersPage}= require('./MyOrdersPage');
 const {OrderSummaryPage}= require('./OrderSummaryPage');
+const {PlaceOrderCreatedByAI}= require('./PlaceOrderCreatedByAI');
 
 
 
@@ -57,6 +58,11 @@ class PageObjectManager
     getMyCartInstance()
     {
         return this.myCartPage??= new MyCartPage(this.page, this.testDataContext,this.testData);
+    }
+
+    getPlaceOrderCreatedByAIInstance()
+    {
+        return this.placeOrderCreatedByAI??= new PlaceOrderCreatedByAI(this.page);
     }
 
     
