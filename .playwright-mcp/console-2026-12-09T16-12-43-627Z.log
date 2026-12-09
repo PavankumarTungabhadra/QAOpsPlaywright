@@ -1,0 +1,7 @@
+[     831ms] [WARNING] [JavaScript Warning: "This page is in Quirks Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”." {file: "https://rahulshettyacademy.com/seleniumPractise/#/" line: 0}] @ https://rahulshettyacademy.com/seleniumPractise/#/:0
+[    1263ms] [LOG] JSHandle@object @ https://rahulshettyacademy.com/seleniumPractise/main.72d06032ddde0bb58142.js:0
+[    1276ms] [LOG] JSHandle@object @ https://rahulshettyacademy.com/seleniumPractise/main.72d06032ddde0bb58142.js:0
+[   30682ms] [LOG] quantity added... @ https://rahulshettyacademy.com/seleniumPractise/main.72d06032ddde0bb58142.js:5
+[   33076ms] [LOG] quantity added... @ https://rahulshettyacademy.com/seleniumPractise/main.72d06032ddde0bb58142.js:5
+[   38760ms] [LOG] 1 @ https://rahulshettyacademy.com/seleniumPractise/main.72d06032ddde0bb58142.js:5
+[   38761ms] [LOG] Array @ https://rahulshettyacademy.com/seleniumPractise/main.72d06032ddde0bb58142.js:5
